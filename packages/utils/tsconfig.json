@@ -1,0 +1,8 @@
+{
+  "extends": "@goodsmith/typescript/react-library.json",
+  "compilerOptions": {
+    "outDir": "dist"
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist", "eslint.config.js"]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "@goodsmith/utils",
+	"type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "check-types": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@goodsmith/eslint": "workspace:*",
+    "@goodsmith/typescript": "workspace:*",
+    "@types/node": "catalog:",
+    "eslint": "^9.34.0",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "clsx": "^2.1.1",
+    "tailwind-merge": "^3.3.1"
+  }
+}

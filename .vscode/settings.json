@@ -3,5 +3,26 @@
     {
       "mode": "auto"
     }
-  ]
+  ],
+  "python-envs.pythonProjects": [
+    {
+      "path": "packages/ui/src/styles",
+      "envManager": "ms-python.python:venv",
+      "packageManager": "ms-python.python:pip"
+    }
+  ],
+  "editor.defaultFormatter": "dbaeumer.vscode-eslint",
+  "editor.formatOnSave": false,
+  "editor.tabSize": 2,
+  "editor.codeActionsOnSave": {
+    "source.fixAll.eslint": "explicit",
+  },
+  "eslint.validate": [
+    "javascript",
+    "javascriptreact",
+    "typescript",
+    "typescriptreact"
+  ],
+  "tailwindCSS.experimental.configFile": "packages/ui/src/globals.css"
+
 }
